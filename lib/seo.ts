@@ -1,6 +1,6 @@
 import { Metadata } from 'next';
 
-const DOMAIN = 'realmiptv.vip';
+const DOMAIN = 'realmiptv.best';
 const FOCUS_KEYWORD = 'RealMIPTV';
 const BRAND_NAME = 'RealMIPTV';
 
